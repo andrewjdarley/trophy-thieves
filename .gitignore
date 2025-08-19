@@ -1,0 +1,8 @@
+# My venv
+brawl-analysis/
+
+*.json
+*.jsonl
+*.png
+*.csv
+.env
