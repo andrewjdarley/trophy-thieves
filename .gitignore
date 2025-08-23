@@ -6,3 +6,8 @@ brawl-analysis/
 *.png
 *.csv
 .env
+
+recent.py
+analysis copy.ipynb
+soulCollector/crawler.py
+soulCollector/
